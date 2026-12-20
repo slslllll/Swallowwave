@@ -20,4 +20,4 @@
 
 支持 Windows 10/11 x64 和 Android 5.1（API 22）及以上版本。
 
-音燕基于 [AudioShare](https://github.com/ysbing/AudioShare) 开发，将 Windows 客户端改为轻量的原生 Win32 程序，并优化安卓播放服务以兼容 Android 5.1（API 22）。项目使用 LGPL-3.0-or-later 许可证。
+音燕的开发受到 [AudioShare](https://github.com/ysbing/AudioShare) 启发。Windows 客户端采用轻量的原生 Win32 实现，安卓播放服务经过优化以兼容 Android 5.1（API 22）。项目保留了 AudioShare 的部分代码，采用 LGPL-3.0-or-later 许可证。

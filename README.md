@@ -20,4 +20,4 @@ Swallowwave streams Windows system audio to Android over USB or Wi-Fi via ADB. T
 
 Supports Windows 10/11 x64 and Android 5.1 (API 22) or later.
 
-Swallowwave builds on [AudioShare](https://github.com/ysbing/AudioShare), replacing the Windows frontend with a lightweight native Win32 client and adapting the playback service to support Android 5.1 (API 22). Licensed under LGPL-3.0-or-later.
+Swallowwave was inspired by [AudioShare](https://github.com/ysbing/AudioShare). It has a lightweight native Win32 client and an Android playback service adapted to support Android 5.1 (API 22). The project retains portions of AudioShare code and is licensed under LGPL-3.0-or-later.
